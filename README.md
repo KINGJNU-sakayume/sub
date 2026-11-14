@@ -49,6 +49,11 @@ PR과 main 배포(`pages.yml`)는 모두 `check.yml`(위 검사)을 통과해야
 | `board/sample.json`, `tools/board-sample.mjs` | 지어낸 상태로 만든 보드 목록 예시와 그 생성기 |
 | `core/board.js`, `core/drawer.js`, `core/origin.js`, `core/backup.js` | 안내판과 사진 도장, 역 직접 찾기·도장첩, 출발역 창, 내보내기·불러오기 |
 | `sign.js`, `map.js` | 역명판 화면, 지도 화면 |
+| `index.html`, `map.html`, `common.css`, `sign.css`, `map.css` | 두 화면의 틀과 스타일 |
+| `sw.js`, `manifest.webmanifest`, `icons/` | 서비스 워커(오프라인), 홈 화면 앱 정보와 아이콘 |
+| `lifehub/index.html`, `lifehub-client.json` | Life Hub 연결 콜백 페이지, 이 앱의 Life Hub 클라이언트 정보(공개 클라이언트) |
+| `tests/` | `board.mjs`·`board-schema.mjs`(보드 타일 규격·업로드 규칙), `smoke.mjs`(브라우저 확인) |
+| `.github/workflows/` | `check.yml`(검사), `pages.yml`(GitHub Pages 배포) |
 
 `core/*.js`는 `window.Core`를 공유해요. HTML의 `<script>` 순서가 곧 의존 순서라서 바꾸지 않아요.
 
