@@ -2,6 +2,15 @@
 
 수도권 전철 노선과 역을 무작위로 뽑아 평소 가지 않던 곳을 탐험하고, 방문한 역을 사진 누끼 스티커로 모으는 개인 기록 페이지예요. 무작위 뽑기는 탐험의 시작이고, 직접 방문한 역도 똑같은 도장첩에 남길 수 있어요. 빌드 없이 정적 파일만으로 돌아가고, 기록은 브라우저 안에만 저장돼요.
 
+## 시작 안내 · Quick start
+
+노선과 역을 차례로 뽑고 실제 방문한 뒤 도장을 남기세요. 추천받은 역과 방문이 완료된 역을 구분할 수 있습니다.
+
+Draw a line and station, then stamp the station after visiting. A suggested destination is separate from an actual visit.
+
+- 관련 파일 · Explore — [`core/lifehub.js`](core/lifehub.js)
+- 로컬 실행 · Run locally — `python3 -m http.server 8000 --bind 127.0.0.1`
+
 ## 탐험과 기록의 원칙
 
 - **메인은 역 뽑기**: 기존처럼 노선을 먼저, 역을 다음에 무작위로 뽑아요. 낯선 목적지를 발견하는 경험이 앱의 중심이에요.
